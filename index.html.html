@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sanya Jaiswal — IT / Software Professional specializing in Front-End Development, Python and DevOps.">
+<title>Sanya Jaiswal | Software & DevOps Portfolio</title>
+<style>
+:root{--bg:#1e2025;--panel:#252830;--panel2:#292c34;--text:#f5f5f7;--muted:#a5a7b0;--pink:#ff0754;--line:#343741;--shadow:0 16px 45px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,92%);margin:auto}
+header{height:78px;display:flex;align-items:center;position:sticky;top:0;z-index:20;background:#1e2025ed;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff0a}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:22px;letter-spacing:-.8px}.brand b{color:var(--pink)}.navlinks{display:flex;gap:25px;align-items:center;font-size:12px;color:#d4d5da}.navlinks a:hover,.navlinks a.active{color:var(--pink)}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;background:var(--pink);color:white;padding:12px 22px;border-radius:3px;font-weight:800;font-size:11px;letter-spacing:.4px;box-shadow:0 8px 22px #ff07543b;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #ff07545c}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:4px}
+main{padding:54px 0 90px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;min-height:510px}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#c4c5cb;margin-bottom:18px}.hero h1{font-size:clamp(34px,4.5vw,58px);line-height:1.13;letter-spacing:-1.8px;margin:0 0 14px;font-weight:850}.pink{color:var(--pink)}.hero h2{font-size:clamp(22px,2.7vw,34px);line-height:1.25;margin:0 0 22px;max-width:580px}.intro{color:var(--muted);font-size:13px;max-width:480px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #555965;color:#eee;padding:11px 19px;font-size:11px;font-weight:750;border-radius:3px}.socialrow{display:flex;gap:12px;align-items:center;margin-top:35px}.socialrow a{width:35px;height:35px;display:grid;place-items:center;border-radius:5px;background:var(--panel2);color:#ddd;font-size:11px;font-weight:800}.socialrow a:hover{background:var(--pink)}
+.portrait{height:410px;max-width:390px;margin:auto;width:100%;background:linear-gradient(145deg,#292c35,#17191e);border:1px solid #ffffff0d;border-radius:8px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.portrait:before{content:"";position:absolute;width:290px;height:290px;border-radius:50%;background:#ff07541c;filter:blur(2px);bottom:-120px}.portrait .silhouette{position:relative;text-align:center;color:#b9bbc4}.avatar{width:135px;height:135px;border-radius:50%;margin:0 auto 18px;background:#343843;display:grid;place-items:center;border:2px solid #ff075477;font-size:42px;font-weight:800;color:white}.portrait small{display:block;color:#9295a0;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}.portrait strong{display:block;color:white;font-size:17px;margin-top:5px}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.quick div{background:var(--panel);padding:15px;border:1px solid #ffffff08;border-radius:5px}.quick b{display:block;color:var(--pink);font-size:18px}.quick span{font-size:10px;color:var(--muted)}
+.section{padding:76px 0 0;scroll-margin-top:85px}.section-head{text-align:center;margin-bottom:32px}.section-head .eyebrow{margin-bottom:6px;color:var(--pink)}.section-head h2{font-size:29px;margin:0;letter-spacing:-.7px}.section-head p{color:var(--muted);font-size:12px;margin:8px auto 0;max-width:560px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:center}.about-photo{min-height:300px;background:linear-gradient(145deg,#292c35,#17191e);border:1px solid #ffffff0d;border-radius:7px;display:grid;place-items:center;text-align:center;color:#aaa}.about-copy h3{font-size:23px;margin:0 0 12px}.about-copy p{font-size:13px;color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}.fact{padding:12px 14px;background:var(--panel);border-left:2px solid var(--pink);font-size:11px}.fact span{display:block;color:var(--muted);font-size:10px}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skillbox,.card{background:var(--panel);border:1px solid #ffffff0a;border-radius:6px;padding:20px}.skillbox h3{font-size:13px;margin:0 0 13px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{font-size:10px;color:#dedfe4;background:#333640;padding:6px 9px;border-radius:3px}.chip:hover{background:var(--pink)}
+.timeline{max-width:850px;margin:auto;position:relative}.timeline:before{content:"";position:absolute;left:10px;top:8px;bottom:10px;width:1px;background:#555965}.job{position:relative;padding:0 0 28px 40px}.job:before{content:"";position:absolute;left:4px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 5px #ff07541c}.job h3{font-size:16px;margin:0}.job .meta{font-size:11px;color:var(--pink);font-weight:700}.job p{font-size:12px;color:var(--muted);margin:7px 0 0}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card h3{font-size:14px;margin:0 0 5px}.card .sub{font-size:11px;color:var(--pink);font-weight:700}.card p{font-size:11px;color:var(--muted);margin:7px 0 0}
+.cert-grid,.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{min-height:150px}.cert .symbol{width:34px;height:34px;border-radius:5px;background:#ff07541b;color:var(--pink);display:grid;place-items:center;font-weight:900;margin-bottom:13px}.project{min-height:190px;display:flex;flex-direction:column;justify-content:space-between}.project .placeholder{height:80px;background:linear-gradient(135deg,#343741,#202229);border-radius:4px;display:grid;place-items:center;color:#898c96;font-size:10px;letter-spacing:1px;margin-bottom:12px}.project h3{font-size:13px;margin:0}.project p{font-size:11px;color:var(--muted)}.project a{font-size:10px;color:var(--pink);font-weight:800}
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}.contact-info .card{margin-bottom:12px}.contact-info small{color:var(--muted);display:block;font-size:10px}.contact-info b{font-size:12px;overflow-wrap:anywhere}.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form input,.form textarea{width:100%;background:var(--panel);border:1px solid var(--line);padding:13px;color:white;font:inherit;font-size:11px;border-radius:4px;outline:none}.form input:focus,.form textarea:focus{border-color:var(--pink)}.form textarea{grid-column:1/-1;min-height:130px;resize:vertical}.form button{justify-self:start;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:10px;text-align:center;margin-top:75px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.navlinks{gap:13px}.hero{gap:25px}.skills-grid{grid-template-columns:repeat(2,1fr)}.cert-grid,.project-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){header{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:#22242b;padding:18px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav>.btn{display:none}main{padding-top:28px}.hero{grid-template-columns:1fr;gap:30px;min-height:unset}.hero-copy{order:1}.hero-visual{order:0}.portrait{height:300px;max-width:100%}.hero h1{font-size:39px}.quick{margin-top:20px}.about,.contact{grid-template-columns:1fr}.about-photo{min-height:220px}.skills-grid,.cert-grid,.project-grid,.two-col{grid-template-columns:1fr}.section{padding-top:58px}.section-head h2{font-size:25px}.facts{grid-template-columns:1fr 1fr}.form{grid-template-columns:1fr}.form textarea{grid-column:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">Sanya<span class="pink">.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <nav class="navlinks" id="navlinks"><a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">HIRE ME</a>
+</div></header>
+<main class="wrap">
+<section class="hero" id="home">
+ <div class="hero-copy">
+  <div class="eyebrow">WELCOME TO MY WORLD</div>
+  <h1>Hi, I'm <span class="pink">Sanya Jaiswal</span></h1>
+  <h2>IT / Software Professional<br>Front-End • Python • DevOps</h2>
+  <p class="intro">I enjoy building web experiences, working with Python-based applications and learning modern DevOps practices. Explore my skills, professional experience and learning journey.</p>
+  <div class="hero-actions"><a class="btn" href="#portfolio">VIEW PORTFOLIO</a><a class="btn-outline" href="#contact">LET'S CONNECT</a></div>
+  <div class="socialrow"><a href="https://www.linkedin.com/in/sanya-jaiswal-45a44b267" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a><a href="https://github.com/sanyagithu" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a><a href="mailto:sanyajaiswal187@gmail.com" aria-label="Email">✉</a></div>
+  <div class="quick"><div><b>3</b><span>INTERNSHIP EXPERIENCES</span></div><div><b>8.47</b><span>MCA CGPA</span></div><div><b>3</b><span>CERTIFICATIONS</span></div></div>
+ </div>
+ <div class="hero-visual"><div class="portrait"><div class="silhouette"><div class="avatar">SJ</div><strong>Sanya Jaiswal</strong><small>Profile photo placeholder</small><small style="margin-top:12px">Replace with your professional photo</small></div></div></div>
+</section>
+
+<section class="section reveal" id="about"><div class="section-head"><div class="eyebrow">GET TO KNOW ME</div><h2>About <span class="pink">Me</span></h2><p>A quick introduction to my education, interests and professional direction.</p></div>
+ <div class="about"><div class="about-photo"><div><div class="avatar">SJ</div><b>Profile photo placeholder</b><div style="font-size:10px">Add Sanya's portrait here</div></div></div>
+ <div class="about-copy"><h3>Who I Am?</h3><p>I am Sanya Jaiswal, an IT / Software professional with academic background in Computer Applications. My areas of focus include front-end development, Python development and DevOps technologies.</p><p>I have gained internship experience across web development, software development and DevOps. I am also currently pursuing offline UI/UX Design Training through the Accenture–NASSCOM Foundation Program at Cetpa Infotech Pvt. Ltd.</p>
+ <div class="facts"><div class="fact"><span>LOCATION</span>Delhi, India</div><div class="fact"><span>EDUCATION</span>MCA – Computer Science</div><div class="fact"><span>EMAIL</span>sanyajaiswal187@gmail.com</div><div class="fact"><span>PHONE</span>+91 8595616749</div></div>
+ <a class="btn" href="#contact">CONTACT ME</a></div></div>
+</section>
+
+<section class="section reveal" id="skills"><div class="section-head"><div class="eyebrow">WHAT I WORK WITH</div><h2>Technical <span class="pink">Skills</span></h2><p>Technologies and tools listed in my resume.</p></div>
+ <div class="skills-grid">
+  <div class="skillbox"><h3>FRONT-END</h3><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div>
+  <div class="skillbox"><h3>BACK-END</h3><div class="chips"><span class="chip">Python</span><span class="chip">Django</span></div></div>
+  <div class="skillbox"><h3>DATABASE</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">SQLite3</span></div></div>
+  <div class="skillbox"><h3>VERSION CONTROL & TOOLS</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span></div></div>
+  <div class="skillbox"><h3>DEPLOYMENT / HOSTING</h3><div class="chips"><span class="chip">Netlify</span></div></div>
+  <div class="skillbox"><h3>DEVOPS</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">GCP</span><span class="chip">CI/CD Pipeline</span></div></div>
+ </div>
+</section>
+
+<section class="section reveal" id="experience"><div class="section-head"><div class="eyebrow">MY JOURNEY</div><h2>Professional <span class="pink">Experience</span></h2><p>Internship experience as presented in the resume.</p></div>
+ <div class="timeline">
+  <article class="job"><h3>DevOps Engineer Intern</h3><div class="meta">MAY 2026 – JUNE 2026 · PUJAPUROHIT BHARAT TECHNOLOGIES PRIVATE LIMITED · GURGAON</div><p>Worked with CI/CD automation, Docker and Kubernetes for containerized application management, Terraform-based infrastructure provisioning on GCP, and system performance monitoring and deployment workflow optimization.</p></article>
+  <article class="job"><h3>Software Developer Intern</h3><div class="meta">AUGUST 2025 – MARCH 2026 · HEXADECIMAL SOFTWARE PVT. LTD. · NOIDA</div><p>Assisted with Python software application development, collaborated with developers to identify and remove bugs, and built databases and table structures for web applications.</p></article>
+  <article class="job"><h3>Web Developer Intern</h3><div class="meta">JULY 2023 – AUGUST 2023 · CODSOFT · MUMBAI</div><p>Assisted in developing responsive web applications using HTML, CSS and JavaScript, and developed user interfaces for existing websites.</p></article>
+ </div>
+</section>
+
+<section class="section reveal" id="education"><div class="section-head"><div class="eyebrow">ACADEMIC BACKGROUND</div><h2>Education & <span class="pink">Training</span></h2></div>
+ <div class="two-col">
+  <div class="card"><h3>Master of Computer Applications (MCA)</h3><div class="sub">AUGUST 2023 · 8.47 CGPA</div><p>Computer Science<br>Noida International University, Noida, India</p></div>
+  <div class="card"><h3>Bachelor of Computer Applications (BCA)</h3><div class="sub">SEPTEMBER 2021 · 7.47 CGPA</div><p>Computer Science<br>Sanskriti University, Mathura, India</p></div>
+  <div class="card" style="grid-column:1/-1"><h3>Professional Training – UI/UX Design</h3><div class="sub">CURRENTLY PURSUING</div><p>Offline UI/UX Design Training · Accenture–NASSCOM Foundation Program at Cetpa Infotech Pvt. Ltd.</p></div>
+ </div>
+</section>
+
+<section class="section reveal"><div class="section-head"><div class="eyebrow">LEARNING & DEVELOPMENT</div><h2>Certifi<span class="pink">cations</span></h2></div>
+ <div class="cert-grid">
+  <div class="card cert"><div class="symbol">H5</div><h3>HTML5 – From Basics to Advanced Level</h3><p>Udemy · EdYoda Digital University<br>Completed July 4, 2023</p></div>
+  <div class="card cert"><div class="symbol">Py</div><h3>Python Developer Essentials Immersive Bootcamp for 2024</h3><p>Udemy<br>Completed December 18, 2023</p></div>
+  <div class="card cert"><div class="symbol">WD</div><h3>Web Development Internship Program</h3><p>CodSoft · MSME-certified organization<br>July 25 – August 25, 2023</p></div>
+ </div>
+</section>
+
+<section class="section reveal" id="portfolio"><div class="section-head"><div class="eyebrow">SELECTED WORK</div><h2>My <span class="pink">Portfolio</span></h2><p>Project details were not included in the supplied resume. Add verified project information and links here.</p></div>
+ <div class="project-grid">
+  <article class="card project"><div><div class="placeholder">PROJECT IMAGE</div><h3>Project One – Add Project Name</h3><p>Replace this placeholder with a short description of a completed project, technologies used and your contribution.</p></div><a href="https://github.com/sanyagithu" target="_blank" rel="noreferrer">ADD PROJECT LINK ↗</a></article>
+  <article class="card project"><div><div class="placeholder">PROJECT IMAGE</div><h3>Project Two – Add Project Name</h3><p>Include only a real project with an accurate description and relevant screenshots.</p></div><a href="https://github.com/sanyagithu" target="_blank" rel="noreferrer">ADD PROJECT LINK ↗</a></article>
+  <article class="card project"><div><div class="placeholder">PROJECT IMAGE</div><h3>Project Three – Add Project Name</h3><p>Showcase another verified project, its tools, and a live demo or repository link.</p></div><a href="https://github.com/sanyagithu" target="_blank" rel="noreferrer">ADD PROJECT LINK ↗</a></article>
+ </div>
+</section>
+
+<section class="section reveal" id="contact"><div class="section-head"><div class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</div><h2>Contact <span class="pink">Me</span></h2><p>For professional opportunities and collaborations, feel free to get in touch.</p></div>
+ <div class="contact"><div class="contact-info">
+  <div class="card"><small>EMAIL</small><b><a href="mailto:sanyajaiswal187@gmail.com">sanyajaiswal187@gmail.com</a></b></div>
+  <div class="card"><small>PHONE</small><b><a href="tel:+918595616749">+91 8595616749</a></b></div>
+  <div class="card"><small>LOCATION</small><b>Delhi, India 110092</b></div>
+  <div class="card"><small>LINKEDIN / GITHUB</small><b><a href="https://www.linkedin.com/in/sanya-jaiswal-45a44b267" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/sanyagithu" target="_blank" rel="noreferrer">GitHub</a></b></div>
+ </div>
+ <form class="card form" id="contactForm">
+  <input required name="name" placeholder="Your Name" aria-label="Your Name">
+  <input required type="email" name="email" placeholder="Your Email" aria-label="Your Email">
+  <textarea required name="message" placeholder="Your Message" aria-label="Your Message"></textarea>
+  <button class="btn" type="submit">SEND MESSAGE</button>
+ </form></div>
+</section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Sanya Jaiswal · IT / Software Professional</div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const subject=encodeURIComponent('Portfolio enquiry from '+f.get('name'));const body=encodeURIComponent('Name: '+f.get('name')+'\nEmail: '+f.get('email')+'\n\n'+f.get('message'));window.location.href='mailto:sanyajaiswal187@gmail.com?subject='+subject+'&body='+body;});
+</script>
+</body></html>
